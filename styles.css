@@ -20,10 +20,10 @@ html, body {
 
 .main-image {
   width: 340px;
+  min-width: 0;
   height: 340px;
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+  object-fit: contain;
+  object-position: center;
 
   user-select: none;
   pointer-events: none;
@@ -49,6 +49,11 @@ html, body {
   margin: 0 4px;
 }
 
+.footer h1 {
+  font: inherit;
+}
+
+.footer h1,
 .footer span {
   color: black;
   -webkit-touch-callout: none;
