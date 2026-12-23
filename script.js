@@ -13,11 +13,7 @@ let current = 0;
 
 function changeImage() {
   current = (current + 1) % images.length;
-  document.getElementById("mainAnimation").style.backgroundImage =
-    `url('${preloaded[current].src}')`;
+  document.getElementById("mainAnimation").src = preloaded[current].src;
 }
 
 setInterval(changeImage, 220);
-
-document.getElementById("mainAnimation").style.backgroundImage =
-  `url('${images[0]}')`;
